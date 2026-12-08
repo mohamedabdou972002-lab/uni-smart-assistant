@@ -1,0 +1,12 @@
+{
+  "id": "./",
+  "name": "UNI SMART ASSISTANT",
+  "short_name": "UNI SMART",
+  "description": "Your Smart University Assistant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101827",
+  "theme_color": "#101827"
+}
